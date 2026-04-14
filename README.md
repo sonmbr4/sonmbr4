@@ -3,6 +3,12 @@
 ###
 
 <div align="center">
+  <img height="200" src="https://imgs.search.brave.com/k0qEM9fj5h7Evr8eDZsnovGom6UW_TyCJ5qRhoboA7A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS50ZW5vci5jb20v/ZktJRzJraUxWUGdB/QUFBTS90aGlzLWlz/LWZpbmUtaXRzLWZp/bmUuZ2lm.gif"  />
+</div>
+
+###
+
+<div align="center">
   <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
@@ -16,6 +22,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="60" alt="mongodb logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
+</div>
+
+###
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=sonmbr4.sonmbr4&"  />
 </div>
 
 ###
@@ -46,14 +58,10 @@
 
 ###
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+<div align="center">
+  <a href="https://open.spotify.com/user/son_brandon">
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=son_brandon&count=3" alt="Spotify recently played"  />
+  </a>
 </div>
 
 ###
