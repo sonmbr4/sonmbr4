@@ -57,11 +57,3 @@
 <p align="left">Hey, I´m Brandon!<br><br>I am a Junior developer who likes to learn self-taught</p>
 
 ###
-
-<div align="center">
-  <a href="https://open.spotify.com/user/son_brandon">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=son_brandon&count=3" alt="Spotify recently played"  />
-  </a>
-</div>
-
-###
